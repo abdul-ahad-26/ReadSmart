@@ -1,0 +1,65 @@
+#customOverlay {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1e1e1e;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  width: 320px;
+  max-height: 70vh;
+  overflow-y: auto;
+  border-radius: 18px; /* Increased for rounder corners */
+  box-shadow: 0 4px 24px rgba(0,0,0,0.45);
+  z-index: 99999;
+  scrollbar-width: thin;
+  scrollbar-color: #444 #222;
+}
+
+/* Hide scrollbar for Webkit browsers (Chrome, Edge, Safari) */
+#customOverlay::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+/* Hide scrollbar for Firefox */
+#customOverlay {
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for IE and Edge */
+#customOverlay {
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.overlay-header {
+  display: flex;
+  justify-content: space-between;
+  background: #111;
+  padding: 6px 10px;
+  cursor: grab;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.word-pill {
+  display: inline-block;
+  background: #333;
+  padding: 4px 8px;
+  margin: 3px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.word-pill.selected { background: #007bff; }
+
+.result-card {
+  background: #2a2a2a;
+  padding: 6px;
+  border-radius: 10px; /* More rounded */
+  margin-top: 8px;
+}
+.overlay-body{
+  padding: 10px;
+}
+.word-card { border-left: 3px solid #007bff; }
+.sentence-card { border-left: 3px solid #28a745; }
